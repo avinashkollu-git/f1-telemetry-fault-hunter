@@ -1,4 +1,4 @@
-# Interview notes
+# Notes
 
 Plain-English notes for explaining this project, and the ideas behind it, out loud.
 

@@ -3,7 +3,7 @@
 Approach: sample the vehicle state on a fixed time grid, label each grid point "fault active"
 or not, then greedily search for the AND-rule of simple thresholds (feature >= x, feature <= x,
 feature == k) that best separates the two (by F1). A hand-rolled, depth-limited rule search,
-kept small so every step can be explained in an interview.
+kept small so every step is easy to explain.
 """
 import numpy as np
 import pandas as pd
